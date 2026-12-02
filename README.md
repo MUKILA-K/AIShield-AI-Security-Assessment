@@ -6,13 +6,14 @@ The platform integrates adversarial testing techniques to generate controlled at
 The system incorporates vulnerability classification, risk scoring, and mitigation recommendations to help developers understand and address identified security issues. Additionally, it generates automated security assessment reports containing test results, vulnerability evidence, severity levels, and suggested corrective actions.
 The proposed platform aims to improve the security, reliability, and trustworthiness of AI applications by providing an accessible and automated approach to AI security assessment.
 # Project objectives
-1.Develop an automated platform for assessing the security of AI-powered applications.
-2.Generate adversarial test cases to identify potential AI security vulnerabilities.
-3.Detect prompt injection attacks and sensitive information leakage.
-4.Evaluate AI-generated responses for potential bias and inconsistent behavior.
-5.Classify identified vulnerabilities based on severity.
-6.Calculate risk scores and recommend suitable mitigation techniques.
+1.Develop an automated platform for assessing the security of AI-powered applications.  
+2.Generate adversarial test cases to identify potential AI security vulnerabilities.  
+3.Detect prompt injection attacks and sensitive information leakage.  
+4.Evaluate AI-generated responses for potential bias and inconsistent behavior.  
+5.Classify identified vulnerabilities based on severity.  
+6.Calculate risk scores and recommend suitable mitigation techniques.  
 7.Generate automated security assessment reports.
+# Modules 
 | No. | Module | Brief Description |
 |---|---|---|
 | 1 | User Authentication | Secure registration, login and user management. |
